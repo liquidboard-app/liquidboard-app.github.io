@@ -11,6 +11,7 @@ import {
   StoryModeIndicator, StoryPlayImage, StoryPlayToggle, StoryProgress,
 } from './styled';
 import { getListFeaturesCopy, getListFeaturesIntroTitles, getListFeaturesControlLabels } from '@/components/Translations/Home/listFeaturesCopy';
+import { getListFeaturesAppItems } from '@/components/Translations/Home/listFeaturesAppItems';
 
 const FeatureIntroHeadingBr = styled.br``;
 
@@ -23,6 +24,7 @@ const ListFeatures: React.FC = () => {
   const segmentRemaining = useRef(6000);
   const segmentDeadline = useRef<number | null>(null);
   const copy = getListFeaturesCopy(lang);
+  const appItems = getListFeaturesAppItems(lang);
   const labels = getListFeaturesControlLabels(lang);
   const [introTitleFirstLine, introTitleSecondLine] = getListFeaturesIntroTitles(lang);
 
@@ -50,7 +52,7 @@ const ListFeatures: React.FC = () => {
     };
   }, [isPlaying]);
 
-  return <ListFeaturesSection aria-labelledby="list-features-heading">
+  return <ListFeaturesSection id="list-features" aria-labelledby="list-features-heading">
     <FeaturesIntro className="features-intro">
       <FeatureIntroHeading>{introTitleFirstLine}<FeatureIntroHeadingBr />{introTitleSecondLine}</FeatureIntroHeading>
       <FeatureIntroDescription>{copy.introDescription}</FeatureIntroDescription>
@@ -89,6 +91,12 @@ const ListFeatures: React.FC = () => {
             <FeatureHeading id="list-features-heading">{copy.heading}</FeatureHeading>
           </FeatureTitle>
           <FeatureDescription className="feature-description">{copy.description}</FeatureDescription>
+          <div className="app-feature-items">
+            {appItems.map((item) => <article className="app-feature-item" key={item.title}>
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+            </article>)}
+          </div>
         </FeatureDetail>
         <FeatureDetail className="secondary">
           <FeatureTitle className="feature-title">

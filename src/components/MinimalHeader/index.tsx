@@ -4,7 +4,7 @@ import { createPortal } from 'react-dom';
 import { Check, Languages, Moon, Sun, X } from 'lucide-react';
 import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from '@/contexts/LanguageContext';
-import { getAccessibilityLabels, getHeaderActionLabels, getLanguageConfig, getMenuToggleLabels, supportedLanguages } from '@/components/Translations/Global/config';
+import { getAccessibilityLabels, getFeaturesLabel, getHeaderActionLabels, getLanguageConfig, getMenuToggleLabels, supportedLanguages } from '@/components/Translations/Global/config';
 import { sentenceCase, titleCaseLatin } from '@/components/Translations/Global/casing';
 import { publicAsset } from '@/utils/publicAssets';
 import { HeaderShell, HeaderBrand, HeaderNav, HeaderLink, HeaderActions, HeaderButton, MenuButton, MenuOverlay } from './styled';
@@ -110,8 +110,8 @@ const MinimalHeader: React.FC = () => {
     setLanguageOpen(false);
     changeStartedRef.current = true;
   }, [languagePhase, selectedLanguage]);
-  const menuItems: Array<{ to: string; label: string; end?: boolean; pricing?: boolean }> = [
-    { to: '/', label: titleCaseLatin(sentenceCase(dict.nav.home, lang), lang), end: true },
+  const menuItems: Array<{ to: string; label: string; end?: boolean; pricing?: boolean; features?: boolean }> = [
+    { to: '/#list-features', label: titleCaseLatin(sentenceCase(getFeaturesLabel(lang), lang), lang), features: true },
     { to: '/about', label: titleCaseLatin(sentenceCase(dict.nav.about, lang), lang) },
     { to: '/#pricing', label: titleCaseLatin(sentenceCase(dict.nav.pricing, lang), lang), pricing: true },
     { to: '/policy', label: titleCaseLatin(sentenceCase(dict.nav.policy, lang), lang) },
@@ -127,13 +127,14 @@ const MinimalHeader: React.FC = () => {
       <HeaderNav className={menuOpen ? 'open' : ''}>
         {menuItems.map((item) => <HeaderLink key={item.to} as={NavLink} to={item.to} end={item.end} onClick={(event) => {
           setMenuOpen(false);
-          if (!item.pricing) return;
+          if (!item.pricing && !item.features) return;
           event.preventDefault();
+          const sectionId = item.features ? 'list-features' : 'pricing';
           if (location.pathname === '/') {
-            const target = document.getElementById('pricing');
+            const target = document.getElementById(sectionId);
             target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
           } else {
-            navigate('/#pricing');
+            navigate(`/#${sectionId}`);
           }
         }}>{item.label}</HeaderLink>)}
         <MobileMenuControls className="mobile-menu-controls">

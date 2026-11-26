@@ -251,19 +251,20 @@ const RoutedPages: React.FC = () => {
   }, [location.pathname]);
 
   useEffect(() => {
-    if (transitionPhase !== 'idle' || displayLocation.pathname !== '/' || displayLocation.hash !== '#pricing') return undefined;
+    if (transitionPhase !== 'idle' || displayLocation.pathname !== '/' || !['#pricing', '#list-features'].includes(displayLocation.hash)) return undefined;
+    const targetId = displayLocation.hash.slice(1);
     let frame = 0;
     let observer: MutationObserver | undefined;
-    const scrollToPricing = () => {
-      const target = document.getElementById('pricing');
+    const scrollToSection = () => {
+      const target = document.getElementById(targetId);
       if (!target) return false;
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       observer?.disconnect();
       return true;
     };
     frame = window.requestAnimationFrame(() => {
-      if (scrollToPricing()) return;
-      observer = new MutationObserver(() => scrollToPricing());
+      if (scrollToSection()) return;
+      observer = new MutationObserver(() => scrollToSection());
       observer.observe(document.getElementById('app-scroll-frame') ?? document.body, { childList: true, subtree: true });
     });
     return () => {

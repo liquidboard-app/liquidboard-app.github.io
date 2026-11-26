@@ -3,7 +3,7 @@ import styled from 'styled-components';
 import { Check } from 'lucide-react';
 import { useTranslation } from '@/contexts/LanguageContext';
 import { getListPricingCopy } from '@/components/Translations/Home/listPricingCopy';
-import { getListPricingPlanNote } from '@/components/Translations/Home/listPricingPlanNotes';
+import { getListPricingLearnMoreLabel, getListPricingPlanNote } from '@/components/Translations/Home/listPricingPlanNotes';
 import { inlineCase } from '@/components/Translations/Global/casing';
 
 const Section = styled.section<{ $tone: string; $index: number }>`
@@ -28,8 +28,9 @@ const Section = styled.section<{ $tone: string; $index: number }>`
   .plan-divider { height: 1px; margin: -5px 0 18px; border: 0; background: color-mix(in srgb, var(--text) 9%, transparent); }
   .paid-card .plan-divider { background: rgba(255,255,255,.18); }
   .plan-features { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
-  .plan-note { flex: 0 0 80px; box-sizing: border-box; margin: 24px 0 0; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); font-size: 14px; line-height: 1.45; font-weight: 600; }
+  .plan-note { flex: 0 0 80px; box-sizing: border-box; margin: 24px 0 0; padding-top: 18px; border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent); font-size: 12px; line-height: 1.45; font-weight: 600; }
   .paid-card .plan-note { border-color: rgba(255,255,255,.22); }
+  .plan-note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
   .plan-features li { display: flex; align-items: center; gap: 11px; font-size: 16px; line-height: 1.4; }
   .plan-features strong { font-weight: 720; }
   .check-badge { display: grid; width: 20px; height: 20px; flex: 0 0 20px; place-items: center; border-radius: 50%; background: #080909; color: #fff; }
@@ -40,7 +41,7 @@ const Section = styled.section<{ $tone: string; $index: number }>`
   .plan-tab-indicator { position: absolute; z-index: 0; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 3); border-radius: 999px; background: ${({ $tone }: { $tone: string }) => $tone === 'green' ? '#22c55e' : $tone === 'blue' ? '#1478ee' : '#ed5146'}; transform: translateX(${({ $index }: { $index: number }) => `${$index * 100}%`}); transition: transform .38s cubic-bezier(.22,1,.36,1), background-color .8s cubic-bezier(.22,1,.36,1); }
   .plan-tab { position: relative; z-index: 1; min-height: 42px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: rgba(255,255,255,.72); font: inherit; font-size: 17px; font-weight: 760; cursor: pointer; -webkit-tap-highlight-color: transparent; }
   .plan-tab[aria-selected='true'] { color: #fff; }
-  .plan-content { animation: pricing-reveal .58s cubic-bezier(.22,1,.36,1) both; }
+  .plan-content { display: flex; flex: 1; flex-direction: column; animation: pricing-reveal .58s cubic-bezier(.22,1,.36,1) both; }
   .plan-content.is-exiting { animation: pricing-hide .18s ease-in both; pointer-events: none; }
   @keyframes pricing-reveal { from { opacity: 0; filter: blur(14px); transform: translateY(8px); } to { opacity: 1; filter: blur(0); transform: translateY(0); } }
   @keyframes pricing-hide { from { opacity: 1; filter: blur(0); transform: translateY(0); } to { opacity: 0; filter: blur(12px); transform: translateY(-4px); } }
@@ -116,8 +117,11 @@ const ListPricing: React.FC = () => {
           <p className="plan-price">{activePlan.price || '—'}</p>
           <hr className="plan-divider" />
           <ul className="plan-features">{renderPlanFeatures(activePlan)}</ul>
+          <p className="plan-note">
+            {getListPricingPlanNote(lang, activePlan.name)}
+            {(activePlan.name === 'Plus' || activePlan.name === 'Pro') && <> <a href="#upgrade-info">{getListPricingLearnMoreLabel(lang)}</a></>}
+          </p>
         </div>
-        <p className="plan-note">{getListPricingPlanNote(lang, activePlan.name)}</p>
       </article>}
     </div>
   </Section>;

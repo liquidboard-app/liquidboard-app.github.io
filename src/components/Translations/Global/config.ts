@@ -34,6 +34,15 @@ const updatesLabels: Record<string, string> = {
 
 export const getUpdatesLabel = (code: string) => updatesLabels[code] ?? updatesLabels.en;
 
+const featuresLabels: Record<string, string> = {
+  en: 'Features', vi: 'Tính Năng', ja: '機能', es: 'Funciones', 'zh-TW': '功能', 'zh-CN': '功能',
+  'pt-BR': 'Recursos', fr: 'Fonctionnalités', de: 'Funktionen', ru: 'Возможности', ko: '기능',
+  hi: 'सुविधाएँ', bn: 'ফিচার', id: 'Fitur', it: 'Funzionalità', th: 'ฟีเจอร์',
+  tl: 'Mga Feature', pl: 'Funkcje', tr: 'Özellikler',
+};
+
+export const getFeaturesLabel = (code: string) => featuresLabels[code] ?? featuresLabels.en;
+
 const menuToggleLabels: Record<string, { menu: string; close: string }> = {
   en: { menu: 'Menu', close: 'Close' },
   vi: { menu: 'Menu', close: 'Đóng' },

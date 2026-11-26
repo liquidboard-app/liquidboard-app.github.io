@@ -32,6 +32,10 @@ export const ListFeaturesSection = styled.section`
   .feature-symbol-green img { width: 27px; height: 17px; filter: brightness(0) invert(1); }
   .feature-copy h2 { margin: 0; font-size: clamp(22px, 2.6vw, 34px); font-weight: 700; }
   .feature-description { max-width: 500px; margin: 0; color: var(--muted-text); font-size: clamp(15px, 1.2vw, 18px); font-weight: 500; line-height: 1.55; }
+  .app-feature-items { display: grid; gap: 12px; margin-top: 24px; }
+  .app-feature-item { padding: 18px 20px; border: 1px solid var(--header-border); border-radius: 16px; }
+  .app-feature-item h3 { margin: 0 0 8px; font-size: clamp(17px, 1.5vw, 20px); font-weight: 700; letter-spacing: -.03em; }
+  .app-feature-item p { margin: 0; color: var(--muted-text); font-size: 14px; line-height: 1.5; }
   .feature-group { display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 22px 0; }
   .feature-group + .feature-group { border-top: 1px solid var(--header-border); }
   .group-index { padding-top: 3px; color: #1478ee; font-size: 12px; font-weight: 800; letter-spacing: .08em; }
