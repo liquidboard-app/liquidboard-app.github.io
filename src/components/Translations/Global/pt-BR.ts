@@ -38,9 +38,9 @@ const ptBR: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Acesso Vitalício',
-        price: 'R$39,90',
+        price: 'R$ 19,90',
         description: 'Plano multitarefa',
-        features: ['250 Textos', '250 Imagens', '250 Adesivos', '15 Grupos Por Tipo', '15 Fixados Por Grupo'],
+        features: ['400 Textos', '400 Imagens', '400 Adesivos', '40 Grupos Por Tipo', '40 Fixados Por Grupo'],
       },
       {
         name: 'Max',

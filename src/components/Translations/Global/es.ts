@@ -38,9 +38,9 @@ const es: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Acceso de por vida',
-        price: '6,49 €',
+        price: '3,99 €',
         description: 'Plan multitarea',
-        features: ['250 Textos', '250 Imágenes', '250 Stickers', '15 Grupos Por Tipo', '15 Fijados Por Grupo'],
+        features: ['400 Textos', '400 Imágenes', '400 Stickers', '40 Grupos Por Tipo', '40 Fijados Por Grupo'],
       },
       {
         name: 'Max',

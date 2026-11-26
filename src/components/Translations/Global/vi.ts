@@ -38,9 +38,9 @@ const vi: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Truy Cập Trọn Đời',
-        price: '₫189.000',
+        price: '₫99.000',
         description: 'Gói Đa Tác Vụ',
-        features: ['250 Văn Bản', '250 Ảnh', '250 Nhãn Dán', '15 Nhóm Mỗi Loại', '15 Ghim Mỗi Nhóm'],
+        features: ['400 Văn Bản', '400 Ảnh', '400 Nhãn Dán', '40 Nhóm Mỗi Loại', '40 Ghim Mỗi Nhóm'],
       },
       {
         name: 'Max',

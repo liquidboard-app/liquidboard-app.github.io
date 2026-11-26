@@ -38,9 +38,9 @@ const pl: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Dożywotni dostęp',
-        price: '27,99 zł',
+        price: '17,99 zł',
         description: 'Plan wielozadaniowy',
-        features: ['250 Tekstów', '250 Obrazów', '250 Naklejek', '15 Grup Na Typ', '15 Przypięć Na Grupę'],
+        features: ['400 Tekstów', '400 Obrazów', '400 Naklejek', '40 Grup Na Typ', '40 Przypięć Na Grupę'],
       },
       {
         name: 'Max',

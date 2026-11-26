@@ -38,9 +38,9 @@ const zhTW: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: '終身存取',
-        price: 'NT$250',
+        price: 'NT$130',
         description: '多工方案',
-        features: ['250 則文字', '250 張圖片', '250 張貼圖', '每種型別 15 個群組', '每個群組 15 個置頂'],
+        features: ['400 則文字', '400 張圖片', '400 張貼圖', '每種型別 40 個群組', '每個群組 40 個置頂'],
       },
       {
         name: 'Max',

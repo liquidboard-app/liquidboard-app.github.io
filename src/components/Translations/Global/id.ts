@@ -38,9 +38,9 @@ const id: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Akses Seumur Hidup',
-        price: 'Rp135.000',
+        price: 'Rp 65.000',
         description: 'Paket multitasking',
-        features: ['250 Teks', '250 Gambar', '250 Stiker', '15 Grup Per Jenis', '15 Sematan Per Grup'],
+        features: ['400 Teks', '400 Gambar', '400 Stiker', '40 Grup Per Jenis', '40 Sematan Per Grup'],
       },
       {
         name: 'Max',

@@ -39,9 +39,9 @@ const en: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Lifetime',
-        price: '$7.49',
+        price: '$3.99',
         description: 'Multitasking plan',
-        features: ['250 Texts', '250 Images', '250 Stickers', '15 Groups Per Type', '15 Pins Per Group'],
+        features: ['400 Texts', '400 Images', '400 Stickers', '40 Groups Per Type', '40 Pins Per Group'],
       },
       {
         name: 'Max',

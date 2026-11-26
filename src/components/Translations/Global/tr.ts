@@ -39,9 +39,9 @@ const tr: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Ömür boyu',
-        price: '₺349',
+        price: '₺149,99',
         description: 'Çoklu görev planı',
-        features: ['250 Metin', '250 Görsel', '250 Çıkartma', 'Tür Başına 15 Grup', 'Grup Başına 15 Sabitleme'],
+        features: ['400 Metin', '400 Görsel', '400 Çıkartma', 'Tür Başına 40 Grup', 'Grup Başına 40 Sabitleme'],
       },
       {
         name: 'Max',

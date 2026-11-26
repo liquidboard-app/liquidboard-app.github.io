@@ -38,9 +38,9 @@ const it: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Accesso a vita',
-        price: '6,49 €',
+        price: '3,99 €',
         description: 'Piano multitasking',
-        features: ['250 Testi', '250 Immagini', '250 Adesivi', '15 Gruppi Per Tipo', '15 Fissati Per Gruppo'],
+        features: ['400 Testi', '400 Immagini', '400 Adesivi', '40 Gruppi Per Tipo', '40 Fissati Per Gruppo'],
       },
       {
         name: 'Max',

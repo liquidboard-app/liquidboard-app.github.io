@@ -38,9 +38,9 @@ const zhCN: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: '终身使用',
-        price: '¥49',
+        price: '¥28',
         description: '多任务方案',
-        features: ['250 条文本', '250 张图片', '250 张贴纸', '每种类型 15 个分组', '每个分组 15 个置顶'],
+        features: ['400 条文本', '400 张图片', '400 张贴纸', '每种类型 40 个分组', '每个分组 40 个置顶'],
       },
       {
         name: 'Max',

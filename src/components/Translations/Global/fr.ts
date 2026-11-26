@@ -38,9 +38,9 @@ const fr: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Accès à vie',
-        price: '6,49 €',
+        price: '3,99 €',
         description: 'Formule multitâche',
-        features: ['250 Textes', '250 Images', '250 Autocollants', '15 Groupes Par Type', '15 Épingles Par Groupe'],
+        features: ['400 Textes', '400 Images', '400 Autocollants', '40 Groupes Par Type', '40 Épingles Par Groupe'],
       },
       {
         name: 'Max',

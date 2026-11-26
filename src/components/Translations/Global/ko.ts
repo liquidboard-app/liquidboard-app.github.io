@@ -38,9 +38,9 @@ const ko: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: '평생 액세스',
-        price: '₩11,000',
+        price: '₩5,900',
         description: '멀티태스킹 플랜',
-        features: ['텍스트 250개', '이미지 250개', '스티커 250개', '유형당 15개 그룹', '그룹당 15개 고정'],
+        features: ['텍스트 400개', '이미지 400개', '스티커 400개', '유형당 40개 그룹', '그룹당 40개 고정'],
       },
       {
         name: 'Max',

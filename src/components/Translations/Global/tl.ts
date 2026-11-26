@@ -38,9 +38,9 @@ const tl: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Panghabambuhay na Pag-access',
-        price: '₱449',
+        price: '₱229',
         description: 'Multitasking na plano',
-        features: ['250 Teksto', '250 Larawan', '250 Sticker', '15 Grupo Bawat Uri', '15 Naka-pin Bawat Grupo'],
+        features: ['400 Teksto', '400 Larawan', '400 Sticker', '40 Grupo Bawat Uri', '40 Naka-pin Bawat Grupo'],
       },
       {
         name: 'Max',

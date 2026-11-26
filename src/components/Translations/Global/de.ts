@@ -38,9 +38,9 @@ const de: LocaleDict = {
         name: 'Pro',
         tone: 'blue',
         lifetime: 'Lebenslanger Zugriff',
-        price: '6,49 €',
+        price: '3,99 €',
         description: 'Multitasking-Tarif',
-        features: ['250 Texte', '250 Bilder', '250 Aufkleber', '15 Gruppen Pro Typ', '15 Pins Pro Gruppe'],
+        features: ['400 Texte', '400 Bilder', '400 Aufkleber', '40 Gruppen Pro Typ', '40 Pins Pro Gruppe'],
       },
       {
         name: 'Max',
